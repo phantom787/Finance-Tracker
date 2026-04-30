@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.financetracker.app-mergeDebugResources-62:/values-v18/values-v18.xml",
+            "map": [
+                {
+                    "source": "/home/gitau/.gradle/caches/transforms-3/de0103ba78edee22d4e2ca357783439b/transformed/appcompat-1.6.1/res/values-v18/values-v18.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "48",
+                        "endOffsets": "99"
+                    }
+                }
+            ]
+        }
+    ]
+}

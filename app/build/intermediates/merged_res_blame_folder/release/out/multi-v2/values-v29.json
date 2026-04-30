@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.financetracker.app-mergeReleaseResources-62:/values-v29/values-v29.xml",
+            "map": [
+                {
+                    "source": "/home/gitau/.gradle/caches/transforms-3/4f4ff867a0a914e4bcbd788e1a33907f/transformed/jetified-core-splashscreen-1.0.1/res/values-v29/values-v29.xml",
+                    "from": {
+                        "startLines": "2,7",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,374",
+                        "endLines": "6,8",
+                        "endColumns": "12,12",
+                        "endOffsets": "369,464"
+                    }
+                }
+            ]
+        }
+    ]
+}

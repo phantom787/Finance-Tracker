@@ -1,0 +1,410 @@
+
+
+
+
+
+DEPARTMENT OF COMPUTING AND INFORMATICS
+         BICT 413: Project II
+                  Proposal
+       TITLE
+Personal Finance Tracker with Spending Insights Using SMS Parsing on Android
+
+          STUDENT NAME
+           David Gitau Maina
+   REGISTRATION NUMBER
+ SC/ICT/1260/22
+ SUPERVISOR:
+                     Madam Salome Ireri
+
+A PROJECT PROPOSAL SUBMITTED IN PARTIAL FULFILMENT OF THE REQUIREMENTS FOR AWARD OF A BACHELOR OF SCIENCE DEGREE IN INFORMATION AND COMMUNICATION TECHNOLOGY OF
+THE LAIKIPIA UNIVERSITY
+JANUARY 2026
+
+
+
+
+
+
+DECLARATION
+This proposal is my original work and to the best of my knowledge has not been presented in any other university or institution for a degree or for consideration of any certification.
+Signature: ________________________ Date: _______________
+Student Name: David Gitau Maina
+Registration Number: __________________
+This proposal has been submitted with my approval as the university supervisor.
+Signature: ________________________ Date: _______________
+Supervisor’s Name: __________________
+Department of Computing and Informatics
+Laikipia University
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+________________________________________
+ABSTRACT
+The rapid growth of mobile banking and digital financial services has transformed how individuals transact and manage money. However, many users still struggle to track their spending effectively due to fragmented financial records across SMS notifications, mobile banking apps, and manual expense entries. This project proposes the design and development of a Personal Finance Tracker with Spending Insights — an Android application developed using Kotlin in Android Studio.
+The application will parse and synchronize transactional SMS messages from the Android Messages app, automatically extract financial data such as transaction amounts, merchants, dates, and categories, and store them in a structured local database. It will provide analytical tools including charts, spending trends, and category-based filtering to help users visualize and manage their expenses.
+The system will generate periodic reports showing category expenditure to support informed financial decision-making. By automating expense tracking through SMS parsing and offering interactive analytics, the proposed solution aims to improve personal financial awareness, budgeting discipline, and spending control.
+________________________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+CONTENTS
+DECLARATION	i
+ABSTRACT	ii
+LIST OF TABLES	iv
+LIST OF FIGURES	v
+CHAPTER 1: INTRODUCTION	1
+1.1.	Project Background and Motivation	1
+1.2.	Problem Statement	1
+1.3.	Project Objectives	1
+1.4.	Scope of the Project	1
+CHAPTER 2: LITERATURE REVIEW	2
+CHAPTER 3: METHODOLOGY	3
+CHAPTER 4: SYSTEM DESIGN	4
+4.1	System Architecture	4
+4.2	System Components	4
+4.3	UML Diagrams 	4
+REFERENCES	5
+IMPLEMENTATION PLAN AND TIMELINE	6
+RESOURCES REQUIRED	7
+EXPECTED OUTCOMES	8
+POTENTIAL CHALLENGES	9
+APPENDICES 	10
+Appendix I: Survey Questions	10
+
+
+ 
+LIST OF TABLES
+Table 1: 	15
+Table 2: 	21
+Table 3: 	35
+
+
+LIST OF FIGURES
+Figure 2.1: M-Pesa Transaction SMS Confirmation 	9
+Figure 2.2: M-Pesa Statement Summary 	13
+Figure 2.3: Paybill Payment Message Format 	28
+Figure 2.4: KCB Account Dashboard 	29
+Figure 2.5: Transaction History List 	30
+
+Figure 2.6: Mini-Statement Interface 	30
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+CHAPTER 1: INTRODUCTION
+1.1 Project Background and Motivation
+Personal financial management is a critical aspect of modern life, yet many individuals lack effective tools to monitor their spending habits. With the proliferation of mobile money and banking services, most financial transactions generate SMS notifications. These messages contain valuable financial data but remain underutilized for structured expense tracking.
+Existing finance apps rely heavily on manual data entry, which is time-consuming and prone to inaccuracies. Automating expense capture through SMS parsing can significantly enhance accuracy and usability. This project is motivated by the need to leverage transactional SMS data to provide automated, real-time spending insights through an Android mobile application.
+
+1.2 Problem Statement
+Despite the widespread availability of banking and mobile money applications, most people struggle to gain meaningful insight into their spending behaviour. Existing bank apps provide transaction histories but offer little to no intelligent categorisation, budgeting support, or trend analysis. Third-party budgeting tools, while powerful, are often expensive, complex, or unavailable in local contexts.
+As a result, many individuals:
+•	Do not track daily expenditures in a systematic way.
+•	Lack visibility into how their spending aligns with their income.
+•	Cannot identify recurring wasteful spending patterns.
+•	Have no tool to set and monitor personalised budgets.
+•	Receive no warnings when approaching or exceeding budget limits.
+This project addresses these gaps by building an accessible, intuitive, and locally relevant personal finance tracker that turns raw transaction data into meaningful financial intelligence.
+1.3 Project Objectives
+General Objective
+To design, develop, and evaluate an Android-based personal finance tracking application that parses transactional SMS messages and provides spending insights through charts and categorized reports.
+Specific Objectives
+1.	To design and implement a secure user authentication and account management system.
+2.	To develop a module for recording, editing, and categorising income and expense transactions.
+3.	To build a budgeting module that allows users to define monthly spending limits per category.
+4.	To implement a spending insights engine that analyses transaction data and produces visual summaries, trend graphs, and category breakdowns.
+5.	To design and integrate a notification/alert system that warns users when budgets are being exceeded.
+6.	To validate the system through user acceptance testing (UAT) and performance evaluation.
+1.4 Scope of the Project
+1.4.1 In Scope
+•	User registration, login, and profile management.
+•	Manual income and expense transaction recording with categories (Food, Transport, Housing, Health, Entertainment, Education, Savings, Other).
+•	Monthly budget setting per category.
+•	Dashboard showing net balance, total income vs. expenses, and recent transactions.
+•	Spending insights: monthly trends (line chart), category breakdown (pie/doughnut chart), top spending categories, and month-over-month comparison.
+•	Budget alerts (in-app notifications).
+•	Export of reports to PDF.
+•	Responsive design for desktop and mobile browsers.
+1.4.2 Out of Scope
+•	Integration with real bank APIs or mobile money systems.
+•	Investment portfolio management or stock tracking.
+•	Machine learning–based predictive forecasting (may be a future enhancement).
+•	Native iOS or Android mobile applications.
+
+CHAPTER 2: LITERATURE REVIEW
+This section reviews existing personal finance systems and identifies gaps the proposed solution will address.
+Case Studies of Existing Systems
+Case 1: M-Pesa
+Overview
+M-Pesa is Kenya’s leading mobile money platform enabling users to send, receive, withdraw, and pay for goods and services via mobile phones. Every transaction generates an SMS notification containing details such as amount, recipient, date, and transaction code.
+Key Features
+•	Peer-to-peer money transfer
+•	Paybill and Till payments
+•	Airtime purchase
+•	Transaction statements
+•	SMS confirmations
+ 
+Figure 2.1: M-Pesa Transaction SMS Confirmation
+ 
+Figure 2.2: M-Pesa Statement Summary
+
+ 
+Figure 2.3: Paybill Payment Message Format
+
+Weaknesses / Gaps
+•	No spending charts or analytics
+•	No automatic expense categorization
+•	Statements are static (PDF/Text)
+•	No budgeting tools
+
+Case 2: KCB Bank Kenya Mobile App
+Overview
+KCB Mobile Banking allows customers to access bank accounts, transfer funds, pay bills, and monitor account activity through smartphones.
+Key Features
+•	Account balance monitoring
+•	Transaction history
+•	Loan services
+•	Fund transfers
+•	Mini-statements
+________________________________________
+ 
+Figure 2.4: KCB Account Dashboard
+ 
+Figure 2.5: Transaction History List
+ 
+Figure 2.6: Mini-Statement Interface
+Weaknesses / Gaps
+•	No SMS transaction synchronization
+•	Limited spending visualization
+•	Requires bank account linkage
+•	No expense categorization analytics
+Case 3: Equity Bank Kenya Mobile App
+Overview
+Equity Mobile is a digital banking platform that allows customers to manage accounts, view transactions, and perform financial operations remotely.
+Key Features
+•	Real-time balance tracking
+•	Transaction monitoring
+•	Bill payments
+•	Loan management
+•	Account statements
+ 
+Figure 2.7: Equity Dashboard Overview
+ 
+Figure 2.8: Transaction Statement Screen
+ 
+Figure 2.9: Account Activity Summary
+Weaknesses / Gaps
+•	No automated expense categorization
+•	Limited financial analytics charts
+•	Does not parse SMS transactions
+•	Focused on banking, not budgeting
+Case 4: Jipay
+Overview
+Jipay is a Kenyan financial planning platform that analyzes uploaded M-Pesa statements to provide spending insights and budgeting recommendations.
+Key Features
+•	Statement upload analysis
+•	Expense categorization
+•	Spending reports
+•	Budget recommendations
+ 
+Figure 2.10: Jipay Spending Dashboard
+ 
+Figure 2.11: Categorized Expense Chart
+
+ 
+Figure 2.12: Statement Upload Interface
+Weaknesses / Gaps
+•	Requires manual statement upload
+•	No real-time SMS parsing
+•	Limited mobile app functionality
+•	Dependent on user file input
+Case 5: Chumz
+Overview
+Chumz is a Kenyan fintech platform focused on goal-based savings and financial discipline through automated saving plans.
+Key Features
+•	Savings goal tracking
+•	Automated contributions
+•	Financial progress charts
+•	Group savings support
+ 
+Figure 2.13: Savings Goals Dashboard
+ 
+Figure 2.14: Contribution History
+ 
+Figure 2.15: Savings Progress Chart
+Weaknesses / Gaps
+•	Focuses on savings, not expenses
+•	No transaction parsing
+•	No spending categorization
+•	No financial analytics on expenditures
+
+
+
+Summary of Gaps Identified
+Feature	M-Pesa	KCB	Equity	Jipay	Chumz	Proposed System
+SMS Transaction Parsing	     X	   X	   X	   X	   X	   =
+Auto Expense Capture	     X	  =	   =	   X	   X	   =
+Spending Charts	     X	   X	   X	   =	   =	   =
+Category Filtering	     X	   X	   X	   =	   X	   =
+Real-Time Sync	     =	   =	   =	   X	   X	   =
+Budget Insights	     X	   X	   X	   =	   =	   =
+Mobile Money Focus	     =	   X	   X	   =	   X	   =
+
+Comparative Observation
+All reviewed systems provide partial financial management capabilities such as transaction tracking, savings monitoring, or statement analysis. However, none integrates automated SMS parsing, real-time expense categorization, interactive spending charts, and mobile-money-focused analytics in a single Android application. The proposed system aims to bridge these gaps by offering an integrated personal finance tracker tailored to transactional SMS data.
+
+
+
+
+
+
+
+
+
+
+
+CHAPTER 3: METHODOLOGY
+Software Development Methodology
+Agile methodology will be used to allow iterative development, continuous testing, and user feedback integration.
+Programming Languages and Tools
+•	Kotlin
+•	XML (UI Design)
+•	SQL
+•	MPAndroidChart Library
+Development Environment
+•	Android Studio
+•	Android SDK
+•	Gradle Build System
+•	Git Version Control
+Data Sources
+•	Transactional SMS messages
+•	User-defined expense categories
+Testing Approach
+•	Unit Testing
+•	Integration Testing
+•	UI Testing
+•	User Acceptance Testing
+
+
+
+
+
+CHAPTER 4: SYSTEM DESIGN
+4.1 System Architecture
+The system will adopt a layered client-side architecture consisting of:
+•	Presentation Layer (UI)
+•	Business Logic Layer
+•	Data Layer
+•	SMS Parsing Module
+4.2 System Components
+User Interface
+Displays dashboards, charts, reports, and filters.
+Backend Logic
+Processes parsed SMS data and applies categorization algorithms.
+Database Layer
+Stores transactions, categories, and summaries.
+APIs / Services
+SMS Content Provider APIs for message access.
+Authentication & Authorization
+Local device authentication (PIN/Biometrics optional).
+4.3 UML Diagrams
+The following diagrams will be included:
+ 
+•	Use Case Diagram – User interactions
+ 
+•	Class Diagram – System structure
+ 
+•	Sequence Diagram – SMS parsing workflow
+ 
+•	Activity Diagram – Expense processing flow
+ 
+•	ER Diagram – Database relationships
+
+
+REFERENCES
+(APA 7th Edition)
+1.	Andrews, J. (2023). Mobile Application Development Using Kotlin. TechPress.
+2.	Smith, R. (2022). Personal Finance Technologies and User Adoption. Journal of FinTech, 14(2), 44-59.
+3.	Google. (2024). Android SMS Retrieval and Permissions Guide.
+4.	Brown, T. (2021). Data Visualization in Mobile Applications. IEEE Software.
+5.	Patel, K. (2020). Expense Tracking Systems Review. International Journal of Computer Applications.
+IMPLEMENTATION PLAN AND TIMELINE
+Phase	Tasks	Duration	Expected Completion
+Planning	Requirement analysis	1 week	September
+Design	Architecture & UML	2 weeks	October
+Development	SMS parsing & core features	4 weeks	November
+Development II	Charts & reports	3 weeks	December
+Testing	System testing	2 weeks	January
+Documentation	Report writing	2 weeks	February
+Finalization	Presentation & submission	2 weeks	March
+
+RESOURCES REQUIRED
+Hardware
+•	Android smartphone
+•	Development laptop
+Software
+•	Android Studio
+•	Kotlin SDK
+•	Git
+Libraries
+•	MPAndroidChart
+•	Room Database
+•	SMS Retriever API
+EXPECTED OUTCOMES
+•	Fully functional Android finance tracker
+•	Automated SMS transaction parsing
+•	Spending charts and dashboards
+•	Category-based reports
+•	User documentation
+•	Tested and deployable APK
+POTENTIAL CHALLENGES
+Challenge	Mitigation
+SMS format variability	Regex optimization
+Permission restrictions	Use secure Android APIs
+Data privacy concerns	Local encryption
+Categorization errors	Manual edit option
+Performance issues	Database indexing
+
+APPENDICES
+Appendix I: Survey Questions
+1.	Do you track your expenses?
+2.	How often do you review spending?
+3.	Do you use finance apps?
+4.	Would SMS auto-tracking help you?

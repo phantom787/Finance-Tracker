@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0F172A</color>
+    <color name="divider">#334155</color>
+    <color name="expense_red">#F44336</color>
+    <color name="income_green">#4CAF50</color>
+    <color name="primary">#1A56DB</color>
+    <color name="primary_dark">#1343b0</color>
+    <color name="savings_teal">#14B8A6</color>
+    <color name="sidebar_bg">#1E293B</color>
+    <color name="sidebar_header_bg">#1A56DB</color>
+    <color name="surface">#1E293B</color>
+    <color name="surface_expense">#2D1515</color>
+    <color name="surface_income">#0D2818</color>
+    <color name="text_hint">#64748B</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="warning_orange">#F59E0B</color>
+    <color name="white">#FFFFFF</color>
+</resources>

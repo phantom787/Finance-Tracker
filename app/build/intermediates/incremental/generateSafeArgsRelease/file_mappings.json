@@ -1,0 +1,1 @@
+[{"navFile":"src/main/res/navigation/nav_graph.xml","javaFiles":["com.financetracker.ui.dashboard.HomeFragmentDirections","com.financetracker.ui.dashboard.DashboardFragmentDirections","com.financetracker.ui.transactions.TransactionsFragmentDirections","com.financetracker.ui.chama.ChamaFragmentDirections","com.financetracker.ui.chama.ChamaDetailsFragmentArgs"]}]

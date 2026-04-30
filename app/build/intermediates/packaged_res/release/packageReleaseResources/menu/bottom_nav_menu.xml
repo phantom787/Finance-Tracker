@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_transactions"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Transactions" />
+    <item
+        android:id="@+id/nav_insights"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Insights" />
+    <item
+        android:id="@+id/nav_chama"
+        android:icon="@android:drawable/btn_star_big_on"
+        android:title="Chama" />
+    <item
+        android:id="@+id/nav_budgets"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Budgets" />
+</menu>

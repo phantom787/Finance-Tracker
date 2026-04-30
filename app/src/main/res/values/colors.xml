@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common Colors -->
+    <color name="primary">#1A56DB</color>
+    <color name="primary_dark">#1343b0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="expense_red">#F44336</color>
+    <color name="income_green">#4CAF50</color>
+    <color name="savings_teal">#14B8A6</color>
+    <color name="warning_orange">#F59E0B</color>
+
+    <!-- Light Theme Colors (Default) -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F8FAFC</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="surface_income">#F0FDF4</color>
+    <color name="surface_expense">#FEF2F2</color>
+    <color name="sidebar_bg">#FFFFFF</color>
+    <color name="sidebar_header_bg">#1A56DB</color>
+</resources>

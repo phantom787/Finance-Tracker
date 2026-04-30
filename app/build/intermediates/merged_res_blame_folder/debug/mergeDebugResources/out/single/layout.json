@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/item_transaction.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/activity_auth.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/item_chama.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/item_chama.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/item_category_summary.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/item_category_summary.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_settings.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_add_transaction.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_add_transaction.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_chama_details.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_chama_details.xml"
+    },
+    {
+        "merged": "com.financetracker.app-mergeDebugResources-63:/layout/fragment_dashboard.xml",
+        "source": "com.financetracker.app-main-66:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_sms_import.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_sms_import.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/item_category_breakdown.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/item_category_breakdown.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/layout_custom_toast.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/layout_custom_toast.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_budgets.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_budgets.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_insights.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_insights.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/dialog_create_chama.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/dialog_create_chama.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/item_notification.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/item_notification.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_notifications.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_notifications.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/activity_main.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_dashboard.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_set_budget.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_set_budget.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_chama.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_chama.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/layout_donation_sidebar.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/layout_donation_sidebar.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_home.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/item_budget.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/item_budget.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/item_transaction_header.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/item_transaction_header.xml"
+    },
+    {
+        "merged": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-mergeDebugResources-63:/layout/fragment_transactions.xml",
+        "source": "/home/gitau/.gradle/daemon/8.13/com.financetracker.app-main-66:/layout/fragment_transactions.xml"
+    }
+]

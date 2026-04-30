@@ -1,0 +1,164 @@
+	
+
+
+
+
+
+
+DEPARTMENT OF COMPUTING AND INFORMATICS
+
+Project Report
+
+
+
+
+
+
+PROJECT TITLE
+
+
+
+
+
+
+STUDENT NAME
+REGISTRATION NUMBER
+
+
+
+
+
+
+A PROJECT REPORT SUBMITTED IN PARTIAL FULFILMENT OF THE REQUIREMENTS FOR AWARD OF BACHELOR OF SCIENCE DEGREE IN COMPUTER SCIENCE OF LAIKIPIA UNIVERSITY
+
+MARCH 2026 
+DECLARATION
+This project is my original work and to the best of my knowledge has not been presented in any other university or institution for a degree or for consideration of any certification.
+
+Signature: 						Date: 
+Student Name
+Registration Number
+
+
+This project report has been submitted with my approval as the university supervisor.
+
+Signature: 						Date: 
+Supervisor Name
+Department of Computing and Informatics
+Laikipia University
+
+
+
+ 
+COPYRIGHT
+© [Your Full Name], [Year]. All rights reserved.
+This project report, "Project Title," is my original work and is protected under copyright law. It has been submitted in partial fulfillment of the requirements for the award of the degree of Bachelor of Science in Computer Science at Laikipia University. 
+No part of this project may be reproduced, stored in a retrieval system, or transmitted in any form or by any means, electronic, mechanical, photocopying, recording, or otherwise, without prior written permission of the author or Laikipia University, except for brief excerpts used for academic or research purposes with proper citation.
+Any unauthorized use, reproduction, or distribution of this work is strictly prohibited and may result in legal action.
+ 
+DEDICATION 
+ 
+ACKNOWLEDGEMENT 
+ 
+ABSTRACT 
+The abstract is a concise summary of your entire project — it gives the reader a quick overview of the study’s purpose, methods, results, and conclusions. It should be one paragraph (about 150–300 words) and written in past tense, since it summarizes work already completed.
+A well-written abstract in a Computer Science project should include:
+Background / Problem Statement – Briefly describe the problem or gap your project addresses. Explain why it’s important or relevant.
+Objectives / Purpose – State the main aim of your project and what you set out to achieve.
+Methodology / Approach – Outline how you developed your system or conducted your study — mention tools, algorithms, programming languages, or frameworks used.
+Results / Key Findings – Summarize what your system achieved or the main outcomes of your evaluation (e.g., system accuracy, performance improvements, usability feedback).
+Conclusion / Recommendations – Highlight the significance of your findings and any possible future improvements or applications. 
+TABLE OF CONTENTS 
+ 
+LIST OF FIGURES 
+ 
+LIST OF TABLES 
+ 
+ABBREVIATIONS 
+ 
+CHAPTER 1: INTRODUCTION
+1.1	Background
+1.2	Problem Statement
+1.3	Aim of the Study
+1.3.1	General Objectives
+1.3.2	Specific Objectives
+1.4	Justification of the Study
+1.5	Scope of the Study
+1.6	Limitations of the Study
+ 
+CHAPTER 2: LITERATURE REVIEW
+2.1	Introduction
+2.2	Case Studies (Discuss at least 4 and include screenshots of each)
+2.2.1	Case 1 – Application 1
+2.2.2	Case 2 – Application 2
+2.2.3	Case 3 – Application 3
+2.2.4	Case 4 – Application 4
+2.3	Comparison of Features of Reviewed Cases – Summary of gaps in existing systems 
+Feature	Case 1	Case 2	Case 3	Case 4	Your Solution
+Feature i	❌	❌	✔	❌	✔
+Feature ii	✔	❌	❌	❌	✔
+Feature iii	✔	❌	❌	❌	✔
+Feature iv	❌	✔	❌	✔	✔
+Feature v	❌	❌	❌	❌	✔
+Feature vi	❌	❌	❌	❌	✔
+Feature vii	✔	❌	❌	❌	✔
+….					
+….					
+
+ 
+CHAPTER 3: METHODOLOGY 
+3.1	Introduction
+3.2	System Development Methodology (identify a suitable SDLC Model and justify your choice and explain each phase of the model of your choice with reference to your project)
+3.2.1	Phase 1
+3.2.2	Phase 2
+3.2.3	Phase 3
+3.2.4	Etc….
+3.3	Requirements Gathering Process (Data Collection)
+3.3.1	Target Users (Describe the Population i.e. user of the system)
+3.3.2	Requirements Collection Tools (Data Collection Tools)
+3.3.3	Analysis and Results of Requirements Collection (How the requirements collected will be analyzed)
+ 
+CHAPTER 4: SYSTEM ANALYSIS AND DESIGN
+4.1	Introduction
+4.2	Software Specification
+4.2.1	Functional Requirements
+4.2.2	Non-Functional Requirements
+4.3	System Modelling (UML Diagrams)
+4.3.1	Context Diagrams
+4.3.2	Use Case Diagrams
+4.3.3	Sequence Diagrams
+4.3.4	Class Diagrams
+4.4	Architectural Design (client-server, repository,…, hybrid)
+4.5	User Interface Design (Include interface mockups and explain what the interfaces should achieve)
+4.5.1	User Interface Design Diagram 1
+4.5.2	User Interface Design Diagram 1
+4.5.3	User Interface Design Diagram 1
+4.5.4	Etc…
+ 
+CHAPTER 5: SYSTEM IMPLEMENTATION AND TESTING
+5.1	Implementation
+5.1.1	Software Requirements (Languages and frameworks to develop application, and requirements for runtime environment)
+5.1.2	Hardware Requirements (Hardware requirements for development and runtime environment)
+5.2	Testing 
+5.2.1	Test Cases
+5.2.2	Test Results
+5.3	Deployment (Outline deployment plan)
+ 
+CHAPTER 6: SUMMARY, CONCLUSION AND RECOMMENDATIONS
+6.1	Summary of Findings
+6.2	Conclusion
+6.3	Recommendations
+ 
+REFERENCES
+
+ 
+APPENDIX
+Appendix 1: Interview guide
+Appendix 2: Questionnaire 
+Appendix 3: User Manual (including screenshots, should flow logically)
+Appendix 4: Sample Code (crucial parts)
+
+
+
+
+

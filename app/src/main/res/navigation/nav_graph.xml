@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.financetracker.ui.dashboard.HomeFragment"
+        android:label="Home">
+        <action android:id="@+id/action_home_to_transactions"
+            app:destination="@id/transactionsFragment"/>
+        <action android:id="@+id/action_home_to_addTransaction"
+            app:destination="@id/addTransactionFragment"/>
+    </fragment>
+
+    <fragment android:id="@+id/dashboardFragment"
+        android:name="com.financetracker.ui.dashboard.DashboardFragment"
+        android:label="Dashboard">
+        <action android:id="@+id/action_dashboard_to_transactions"
+            app:destination="@id/transactionsFragment"/>
+        <action android:id="@+id/action_dashboard_to_addTransaction"
+            app:destination="@id/addTransactionFragment"/>
+    </fragment>
+
+    <fragment android:id="@+id/transactionsFragment"
+        android:name="com.financetracker.ui.transactions.TransactionsFragment"
+        android:label="Transactions">
+        <action android:id="@+id/action_transactions_to_addTransaction"
+            app:destination="@id/addTransactionFragment"/>
+    </fragment>
+
+    <fragment android:id="@+id/insightsFragment"
+        android:name="com.financetracker.ui.insights.InsightsFragment"
+        android:label="Insights"/>
+
+    <fragment android:id="@+id/chamaFragment"
+        android:name="com.financetracker.ui.chama.ChamaFragment"
+        android:label="Chama">
+        <action android:id="@+id/action_chamaFragment_to_chamaDetailsFragment"
+            app:destination="@id/chamaDetailsFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/chamaDetailsFragment"
+        android:name="com.financetracker.ui.chama.ChamaDetailsFragment"
+        android:label="Group Details">
+        <argument
+            android:name="chamaId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment android:id="@+id/budgetsFragment"
+        android:name="com.financetracker.ui.budgets.BudgetsFragment"
+        android:label="Budgets"/>
+
+    <fragment android:id="@+id/smsImportFragment"
+        android:name="com.financetracker.data.sms.SmsImportFragment"
+        android:label="Import SMS"/>
+
+    <fragment android:id="@+id/addTransactionFragment"
+        android:name="com.financetracker.ui.addtransaction.AddTransactionFragment"
+        android:label="Add Transaction"/>
+
+    <fragment android:id="@+id/setBudgetFragment"
+        android:name="com.financetracker.ui.categories.SetBudgetFragment"
+        android:label="Set Budget" />
+
+    <fragment android:id="@+id/notificationsFragment"
+        android:name="com.financetracker.ui.notifications.NotificationsFragment"
+        android:label="Notifications" />
+
+    <fragment android:id="@+id/settingsFragment"
+        android:name="com.financetracker.ui.settings.SettingsFragment"
+        android:label="Settings" />
+
+</navigation>

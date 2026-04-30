@@ -1,0 +1,4 @@
+com.financetracker.test.app-androidTest-0 /home/gitau/Desktop/FinanceTracker/app/build/generated/res/resValues/androidTest/debug
+com.financetracker.test.app-mergeDebugAndroidTestResources-1 /home/gitau/Desktop/FinanceTracker/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.financetracker.test.app-mergeDebugAndroidTestResources-2 /home/gitau/Desktop/FinanceTracker/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.financetracker.test.app-merged_res-3 /home/gitau/Desktop/FinanceTracker/app/build/intermediates/merged_res/debugAndroidTest

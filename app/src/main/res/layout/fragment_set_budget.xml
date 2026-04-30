@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fragment_set_budget.xml -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Category" android:textColor="@color/text_secondary"
+            android:textSize="13sp" android:layout_marginBottom="4dp"/>
+        <Spinner android:id="@+id/spinnerCategory" android:layout_width="match_parent"
+            android:layout_height="52dp" android:background="@drawable/spinner_bg"
+            android:layout_marginBottom="16dp" android:padding="12dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/InputField" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+            android:hint="Monthly Budget Limit (KES)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etLimit" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="numberDecimal"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/InputField" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="14dp"
+            android:hint="Minimum Spend for Under-Spend Alert (optional)">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etMinSpend" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="numberDecimal"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Mark as Crucial Category"
+                android:textColor="@color/text_primary" android:textSize="14sp"/>
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/switchCrucial" android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/btnSaveBudget" style="@style/ButtonPrimary"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:text="Set Budget"/>
+        <Button android:id="@+id/btnCancelBudget" style="@style/ButtonOutline"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:layout_marginTop="10dp" android:text="Cancel"/>
+    </LinearLayout>
+</ScrollView>
